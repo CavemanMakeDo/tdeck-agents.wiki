@@ -4,6 +4,7 @@
 - [Quick start](Quick-Start)
 - [Backends](Backends)
 - [Using the deck](Using-the-Deck)
+- [Customizing the relay](Customizing-the-Relay)
 - [Architecture](Architecture)
 - [Troubleshooting](Troubleshooting)
 - [Building from source](Building-from-Source)

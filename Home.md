@@ -8,6 +8,7 @@ Everything past the [README](https://github.com/CavemanMakeDo/tdeck-agents/blob/
 | [Quick start](Quick-Start) | Relay, flashing and pairing, start to finish |
 | [Backends](Backends) | Recipes: Ollama, LM Studio, llama.cpp, vLLM, OpenAI, agent APIs, Whisper, Kokoro |
 | [Using the deck](Using-the-Deck) | Controls, settings, commands, the SD card |
+| [Customizing the relay](Customizing-the-Relay) | Python agents, your own relay, and the safety notes that go with them |
 | [Architecture](Architecture) | How the pieces fit: the relay API, pairing, speech, the firmware |
 | [Troubleshooting](Troubleshooting) | Symptoms and fixes, including the weird ones |
 | [Building from source](Building-from-Source) | PlatformIO, flashing over USB, serial commands, screenshots |
